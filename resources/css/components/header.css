@@ -86,6 +86,80 @@
     color: #4f46e5;
 }
 
+.account-dropdown {
+    position: relative;
+}
+
+.account-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 20;
+    display: flex;
+    width: 224px;
+    flex-direction: column;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 12px 28px rgb(15 23 42 / 14%), 0 2px 6px rgb(15 23 42 / 6%);
+    padding: 6px;
+}
+
+.account-dropdown-menu button {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 10px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    padding: 10px 11px;
+    color: #334155;
+    cursor: pointer;
+    font-size: 13px;
+    text-align: left;
+}
+
+.account-dropdown-menu button:hover {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+.account-dropdown-menu button:focus-visible {
+    outline: 2px solid #818cf8;
+    outline-offset: -2px;
+}
+
+.account-dropdown-menu button svg {
+    width: 17px;
+    height: 17px;
+    flex: 0 0 17px;
+    color: #64748b;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.7;
+}
+
+.dropdown-divider {
+    height: 1px;
+    margin: 5px 4px;
+    background: #e2e8f0;
+}
+
+.account-dropdown-menu .logout-button {
+    color: #dc2626;
+}
+
+.account-dropdown-menu .logout-button:hover {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.account-dropdown-menu .logout-button svg {
+    color: currentColor;
+}
+
 .account-avatar {
     display: grid;
     width: 36px;
