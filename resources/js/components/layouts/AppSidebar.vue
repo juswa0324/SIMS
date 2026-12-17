@@ -16,6 +16,8 @@ import { useRoute } from 'vue-router';
 
 
 
+const emit = defineEmits(['navigate']);
+
 defineProps({
     sidebarOpen: {
         type: Boolean,
@@ -106,6 +108,7 @@ const menuItems = [
                     :to="item.route"
                     class="nav-link"
                     active-class="is-active"
+                    @click="emit('navigate')"
                 >
                     <span class="nav-icon">
                         <component :is="item.icon" />
