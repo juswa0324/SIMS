@@ -423,3 +423,57 @@ button {
         padding-bottom: 10px;
     }
 }
+
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.card {
+    background: white;
+
+    border-radius: 1.1rem;
+
+    border: 1px solid rgb(226 232 240 / 0.7);
+
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+
+    overflow: visible;
+
+    transition:
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.card-header {
+    padding: 1rem 1.25rem;
+
+    border-bottom: 1px solid rgb(226 232 240 / 0.6);
+
+    background: rgba(255, 255, 255, 0.82);
+
+    backdrop-filter: blur(8px);
+
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+}
+
+/* =========================================================
+   CARD BODY
+========================================================= */
+
+.card-body {
+    overflow: hidden;
+
+    border-bottom-left-radius: inherit;
+    border-bottom-right-radius: inherit;
+}

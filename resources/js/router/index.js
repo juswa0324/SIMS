@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from "vue-router";
 
 // Page components
 import Dashboard from "../views/Dashboard.vue";
+import Products from "../views/Products.vue";
 
 const Placeholder = {
     template: '<div class="content-panel"><h2>Page coming soon</h2></div>',
@@ -20,7 +21,7 @@ const routes = [
     {
         path: "/products",
         name: "Products",
-        component: Placeholder,
+        component: Products,
     },
     {
         path: "/sales",
